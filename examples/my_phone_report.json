@@ -1,0 +1,35 @@
+{
+  "specs": {
+    "condition": "Used",
+    "pta_status": "PTA Approved"
+  },
+  "report": {
+    "report_id": "PP-20261125-2508",
+    "health_score": 73,
+    "device": {
+      "brand": "samsung",
+      "model": "SM-A045F",
+      "android_version": "14",
+      "security_patch": "2025-04-01",
+      "chipset": "Mediatek MT6765V/CB",
+      "ram_gb": 3.7,
+      "storage_gb": 50.4,
+      "resolution": "720x1600",
+      "refresh_rate_hz": 60
+    },
+    "tests": [
+      {"name": "Speaker", "status": "failed", "notes": "The microphone did not pick up the speaker tone. Check the speaker isn't blocked, or retest in a quieter room."},
+      {"name": "Microphone", "status": "warning", "notes": "Peak level -26.3 dB captured from ambient sound."},
+      {"name": "Camera", "status": "passed", "notes": "2 of 2 camera(s) opened successfully."},
+      {"name": "Flashlight", "status": "passed"},
+      {"name": "Vibration", "status": "passed"},
+      {"name": "Sensors", "status": "passed"},
+      {"name": "Battery", "status": "passed"},
+      {"name": "Temperature Check", "status": "passed"},
+      {"name": "Processor Speed", "status": "passed"},
+      {"name": "Connectivity Check", "status": "warning", "notes": "No active network interface found. Turn on Wi-Fi or mobile data and re-test."},
+      {"name": "USB Port Test", "status": "warning", "notes": "No USB connection detected. Plug in a cable and re-test to verify the port."},
+      {"name": "OS Information", "status": "warning", "notes": "Security patch (2025-04-01) is more than a year old; the device may be missing important updates."}
+    ]
+  }
+}
